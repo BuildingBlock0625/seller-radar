@@ -213,5 +213,65 @@
       "note": "官方学习和政策入口，非卖家论坛。"
     }
   ],
-  "run": null
+  "run": {
+    "at": "2026-11-28T08:41:29.716217+00:00",
+    "results": [
+      {
+        "source": "amazon",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "temu-cn",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "temu-uk",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "ecommerce",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "facebookads",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "shopify",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "shopify-dev",
+        "status": "失败",
+        "error": "feed exceeds 2MB limit",
+        "added": 0
+      },
+      {
+        "source": "shopify-community",
+        "status": "未启用",
+        "added": 0
+      },
+      {
+        "source": "ebay",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "tiktok",
+        "status": "待导入",
+        "added": 0
+      },
+      {
+        "source": "walmart",
+        "status": "待导入",
+        "added": 0
+      }
+    ]
+  }
 }
