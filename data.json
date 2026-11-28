@@ -1,0 +1,217 @@
+{
+  "items": [
+    {
+      "source": "amazon",
+      "title": "新品上线两天，如何获得首单？",
+      "original_title": "New Amazon Brand – How Can We Generate Our First Sales and Grow Organically or Through Sponsored Ads?",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/c454eeb1-e48e-455c-b757-e0f83e5a5239",
+      "published": "",
+      "topic": "新品冷启动",
+      "kind": "卖家自述",
+      "quote": "Our product listing has been live for approximately two days, but we have not received any sales yet.",
+      "translation": "商品上线约两天，但还没有获得任何销售订单。",
+      "summary": "新品牌希望明确广告开启时间、自然曝光和首批库存的经营策略。",
+      "market": "美国",
+      "model": "FBA / 自有品牌",
+      "snapshot": true
+    },
+    {
+      "source": "amazon",
+      "title": "优惠券工作流持续加载失败",
+      "original_title": "coupon page Failed to load workflow Failed to load workflow. Please try again.",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/9040f142-4dcf-4fde-896a-f39367b72a50",
+      "published": "",
+      "topic": "营销工具",
+      "kind": "卖家自述",
+      "quote": "Aleady one week, amazon coupon page still show Failed to load workflow",
+      "translation": "已经一周了，Amazon 优惠券页面仍然显示工作流加载失败。",
+      "summary": "卖家称优惠券入口持续异常，影响营销工具使用。",
+      "market": "美国",
+      "snapshot": true
+    },
+    {
+      "source": "temu-cn",
+      "title": "半托管商家希望了解流量来源和广告成本",
+      "url": "https://www.wearesellers.com/question/103562",
+      "published": "2025-03-25",
+      "topic": "广告与流量",
+      "kind": "卖家提问",
+      "quote": "",
+      "translation": "",
+      "summary": "一位从 Amazon 转向 Temu 半托管的卖家询问自然流量、促销、广告和补贴费用归属。站点限制转载，因此仅保留自主摘要和原帖链接。",
+      "market": "未知",
+      "model": "半托管",
+      "views": 10941,
+      "snapshot": true
+    },
+    {
+      "source": "temu-cn",
+      "title": "卖家讨论 Temu 的盈利方式",
+      "url": "https://www.wearesellers.com/question/70658",
+      "published": "",
+      "topic": "盈利与成本",
+      "kind": "卖家提问",
+      "quote": "",
+      "translation": "",
+      "summary": "社区讨论 Temu 商业模式及入驻商家的盈利路径。此处仅记录讨论主题，不推断实际利润。",
+      "snapshot": true
+    },
+    {
+      "source": "ecommerce",
+      "title": "黑五预热会不会抑制当期转化？",
+      "original_title": "The Black Friday Promo Dilemna",
+      "url": "https://www.reddit.com/r/ecommerce/comments/1xr27bi/the_black_friday_promo_dilemna/",
+      "published": "2026-11-08",
+      "topic": "大促与折扣",
+      "kind": "卖家自述",
+      "quote": "I run paid ads and they account for 90% of my traffic.",
+      "translation": "我投放付费广告，它占我流量的90%。",
+      "summary": "商家担忧提前告知黑五折扣会让已经有购买意愿的顾客推迟下单。",
+      "model": "独立站（自述）",
+      "snapshot": true
+    },
+    {
+      "source": "ecommerce",
+      "title": "黑五和网一，哪个销售日更重要？",
+      "original_title": "Was Black Friday or Cyber Monday your biggest day last year?",
+      "url": "https://www.reddit.com/r/ecommerce/comments/1y3orj5/was_black_friday_or_cyber_monday_your_biggest_day/",
+      "published": "2026-11-24",
+      "topic": "大促与折扣",
+      "kind": "社区提问",
+      "quote": "",
+      "summary": "社区比较黑五与网一的经营表现；仅检索摘要，详情未核验。",
+      "snapshot": true
+    },
+    {
+      "source": "facebookads",
+      "title": "黑五前法国珠宝店广告销售出现断层",
+      "original_title": "11 purchases, then 9 days with zero sales on almost identical spend. Did anyone else see a drop after Nov 18?",
+      "url": "https://www.reddit.com/r/FacebookAds/comments/1y6rvcs/title_11_purchases_then_9_days_with_zero_sales_on/",
+      "published": "2026-11-27",
+      "topic": "广告与流量",
+      "kind": "卖家自述",
+      "quote": "I run a small jewelry ecommerce store targeting France",
+      "translation": "我经营一家面向法国的小型珠宝电商店铺。",
+      "summary": "卖家报告在相近广告支出下连续多天没有成交，怀疑旺季流量变化；原因尚未验证。",
+      "market": "法国",
+      "snapshot": true
+    },
+    {
+      "source": "shopify",
+      "title": "Shopify 将 Updates 升级为可购物内容 Posts",
+      "url": "https://changelog.shopify.com/posts/updates-is-now-posts-publish-shoppable-content-to-the-shop-feed",
+      "published": "",
+      "topic": "营销工具",
+      "kind": "官方公告",
+      "quote": "",
+      "summary": "官方功能更新允许商家通过 Shop feed 发布商品相关内容。此条不是卖家反馈。",
+      "snapshot": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "amazon",
+      "name": "Amazon Seller Forums",
+      "platform": "Amazon",
+      "priority": "P0",
+      "kind": "manual",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions",
+      "note": "官方论坛，帖子仍属卖家自述。使用授权采集或导入；默认不直接抓取。"
+    },
+    {
+      "id": "temu-cn",
+      "name": "知无不言 · Temu",
+      "platform": "Temu",
+      "priority": "P0",
+      "kind": "manual",
+      "url": "https://www.wearesellers.com/explore/category-79",
+      "note": "中国卖家；站点限制转载，默认仅导入链接、授权摘录及自主摘要。"
+    },
+    {
+      "id": "temu-uk",
+      "name": "r/temuselleruk",
+      "platform": "Temu",
+      "priority": "P0",
+      "kind": "manual",
+      "url": "https://www.reddit.com/r/temuselleruk/",
+      "note": "英国本土卖家；通过获授权 Reddit API 或人工导入。"
+    },
+    {
+      "id": "ecommerce",
+      "name": "r/ecommerce",
+      "platform": "跨平台",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://www.reddit.com/r/ecommerce/",
+      "note": "跨平台经营经验；按实际卖家身份筛选，过滤引流。"
+    },
+    {
+      "id": "facebookads",
+      "name": "r/FacebookAds",
+      "platform": "跨平台",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://www.reddit.com/r/FacebookAds/",
+      "note": "独立站广告投放；补充信源，需授权访问。"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify Changelog",
+      "platform": "Shopify",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://changelog.shopify.com/",
+      "note": "官方功能动态，导入后标记为官方公告。"
+    },
+    {
+      "id": "shopify-dev",
+      "name": "Shopify Developer Changelog",
+      "platform": "Shopify",
+      "priority": "P2",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://shopify.dev/changelog",
+      "feed": "https://shopify.dev/changelog/feed.xml",
+      "note": "公开订阅；开发者动态，非卖家原声。实时连通性需本地验证。"
+    },
+    {
+      "id": "shopify-community",
+      "name": "Shopify Community",
+      "platform": "Shopify",
+      "priority": "P1",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://community.shopify.com/",
+      "feed": "https://community.shopify.com/latest.rss",
+      "note": "候选 RSS，启用前核对订阅地址及使用条款。"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay Community",
+      "platform": "eBay",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://community.ebay.com/",
+      "note": "候选社区入口；默认人工导入。"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok Shop Academy",
+      "platform": "TikTok Shop",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://seller-us.tiktok.com/university",
+      "note": "美国站官方规则入口，非卖家论坛。"
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart Marketplace Learn",
+      "platform": "Walmart",
+      "priority": "P1",
+      "kind": "manual",
+      "url": "https://marketplacelearn.walmart.com/",
+      "note": "官方学习和政策入口，非卖家论坛。"
+    }
+  ],
+  "run": null
+}

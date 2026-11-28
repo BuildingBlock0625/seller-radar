@@ -1,0 +1,105 @@
+[
+  {
+    "id": "amazon",
+    "name": "Amazon Seller Forums",
+    "platform": "Amazon",
+    "priority": "P0",
+    "kind": "manual",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions",
+    "note": "官方论坛，帖子仍属卖家自述。使用授权采集或导入；默认不直接抓取。"
+  },
+  {
+    "id": "temu-cn",
+    "name": "知无不言 · Temu",
+    "platform": "Temu",
+    "priority": "P0",
+    "kind": "manual",
+    "url": "https://www.wearesellers.com/explore/category-79",
+    "note": "中国卖家；站点限制转载，默认仅导入链接、授权摘录及自主摘要。"
+  },
+  {
+    "id": "temu-uk",
+    "name": "r/temuselleruk",
+    "platform": "Temu",
+    "priority": "P0",
+    "kind": "manual",
+    "url": "https://www.reddit.com/r/temuselleruk/",
+    "note": "英国本土卖家；通过获授权 Reddit API 或人工导入。"
+  },
+  {
+    "id": "ecommerce",
+    "name": "r/ecommerce",
+    "platform": "跨平台",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://www.reddit.com/r/ecommerce/",
+    "note": "跨平台经营经验；按实际卖家身份筛选，过滤引流。"
+  },
+  {
+    "id": "facebookads",
+    "name": "r/FacebookAds",
+    "platform": "跨平台",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://www.reddit.com/r/FacebookAds/",
+    "note": "独立站广告投放；补充信源，需授权访问。"
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify Changelog",
+    "platform": "Shopify",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://changelog.shopify.com/",
+    "note": "官方功能动态，导入后标记为官方公告。"
+  },
+  {
+    "id": "shopify-dev",
+    "name": "Shopify Developer Changelog",
+    "platform": "Shopify",
+    "priority": "P2",
+    "kind": "rss",
+    "enabled": true,
+    "url": "https://shopify.dev/changelog",
+    "feed": "https://shopify.dev/changelog/feed.xml",
+    "note": "公开订阅；开发者动态，非卖家原声。实时连通性需本地验证。"
+  },
+  {
+    "id": "shopify-community",
+    "name": "Shopify Community",
+    "platform": "Shopify",
+    "priority": "P1",
+    "kind": "rss",
+    "enabled": false,
+    "url": "https://community.shopify.com/",
+    "feed": "https://community.shopify.com/latest.rss",
+    "note": "候选 RSS，启用前核对订阅地址及使用条款。"
+  },
+  {
+    "id": "ebay",
+    "name": "eBay Community",
+    "platform": "eBay",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://community.ebay.com/",
+    "note": "候选社区入口；默认人工导入。"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok Shop Academy",
+    "platform": "TikTok Shop",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://seller-us.tiktok.com/university",
+    "note": "美国站官方规则入口，非卖家论坛。"
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart Marketplace Learn",
+    "platform": "Walmart",
+    "priority": "P1",
+    "kind": "manual",
+    "url": "https://marketplacelearn.walmart.com/",
+    "note": "官方学习和政策入口，非卖家论坛。"
+  }
+]
