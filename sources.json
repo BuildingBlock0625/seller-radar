@@ -6,7 +6,7 @@
     "priority": "P0",
     "kind": "manual",
     "url": "https://sellercentral.amazon.com/seller-forums/discussions",
-    "note": "官方论坛，帖子仍属卖家自述。使用授权采集或导入；默认不直接抓取。"
+    "note": "保留官方/社区入口；站点条款限制自动抓取，需取得许可后通过审核导入。"
   },
   {
     "id": "temu-cn",
@@ -15,7 +15,7 @@
     "priority": "P0",
     "kind": "manual",
     "url": "https://www.wearesellers.com/explore/category-79",
-    "note": "中国卖家；站点限制转载，默认仅导入链接、授权摘录及自主摘要。"
+    "note": "保留官方/社区入口；站点条款限制自动抓取，需取得许可后通过审核导入。"
   },
   {
     "id": "temu-uk",
@@ -24,7 +24,7 @@
     "priority": "P0",
     "kind": "manual",
     "url": "https://www.reddit.com/r/temuselleruk/",
-    "note": "英国本土卖家；通过获授权 Reddit API 或人工导入。"
+    "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
   },
   {
     "id": "ecommerce",
@@ -33,7 +33,7 @@
     "priority": "P1",
     "kind": "manual",
     "url": "https://www.reddit.com/r/ecommerce/",
-    "note": "跨平台经营经验；按实际卖家身份筛选，过滤引流。"
+    "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
   },
   {
     "id": "facebookads",
@@ -42,16 +42,18 @@
     "priority": "P1",
     "kind": "manual",
     "url": "https://www.reddit.com/r/FacebookAds/",
-    "note": "独立站广告投放；补充信源，需授权访问。"
+    "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
   },
   {
     "id": "shopify",
     "name": "Shopify Changelog",
     "platform": "Shopify",
     "priority": "P1",
-    "kind": "manual",
+    "kind": "rss",
     "url": "https://changelog.shopify.com/",
-    "note": "官方功能动态，导入后标记为官方公告。"
+    "note": "公开官方更新订阅，实际连接待运行验证；仅收标题、日期和链接。",
+    "enabled": true,
+    "feed": "https://changelog.shopify.com/feed"
   },
   {
     "id": "shopify-dev",
@@ -62,7 +64,7 @@
     "enabled": true,
     "url": "https://shopify.dev/changelog",
     "feed": "https://shopify.dev/changelog/feed.xml",
-    "note": "公开订阅；开发者动态，非卖家原声。实时连通性需本地验证。"
+    "note": "公开开发者订阅；采用有界流量限制，仅收近期标题、日期和链接。"
   },
   {
     "id": "shopify-community",
@@ -70,10 +72,11 @@
     "platform": "Shopify",
     "priority": "P1",
     "kind": "rss",
-    "enabled": false,
+    "enabled": true,
     "url": "https://community.shopify.com/",
     "feed": "https://community.shopify.com/latest.rss",
-    "note": "候选 RSS，启用前核对订阅地址及使用条款。"
+    "note": "社区公开订阅候选；仅收标题和链接，不把社区帖子标记为官方公告或已核实原声。运行后检查可用性。",
+    "record_kind": "待核验线索"
   },
   {
     "id": "ebay",

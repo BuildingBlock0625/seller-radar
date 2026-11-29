@@ -8,6 +8,7 @@ on:
     paths:
       - index.html
       - collect.py
+      - test_collect.py
       - sources.json
       - data.json
       - '.github/workflows/publish.yml'
@@ -29,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Run collector tests
+        run: python -m unittest -v test_collect
       - name: Refresh public RSS snapshot
         run: python collect.py
       - name: Persist snapshot

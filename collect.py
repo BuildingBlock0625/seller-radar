@@ -2,11 +2,14 @@
 import datetime as dt
 import email.utils
 import json
-import re
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+MAX_FEED_BYTES = 16 * 1024 * 1024
+LOOKBACK_DAYS = 7
+MAX_NEW_PER_SOURCE = 100
 
 ROOT = Path(__file__).resolve().parent
 UTC = dt.timezone.utc
@@ -40,6 +43,8 @@ def link(node,base):
             if u: return u
     return ""
 def parse(data,base):
+    if b"<!DOCTYPE" in data.upper() or b"<!ENTITY" in data.upper():
+        raise ValueError("DTD/entity declarations not allowed")
     root=ET.fromstring(data)
     for n in root.iter():
         if tag(n) not in ("item","entry"): continue
@@ -55,22 +60,25 @@ def run():
     results=[]
     for s in sources:
         if s["kind"]!="rss" or not s.get("enabled"):
-            results.append({"source":s["id"],"status":"待导入" if s["kind"]=="manual" else "未启用","added":0})
+            results.append({"source":s["id"],"status":"待授权/审核导入" if s["kind"]=="manual" else "未启用","added":0})
             continue
         added=0
         try:
             req=urllib.request.Request(s["feed"],headers={"User-Agent":"SellerRadar/0.2 (public RSS reader)","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml"})
             with urllib.request.urlopen(req,timeout=25) as f:
-                raw=f.read(2_000_001)
-                if len(raw)>2_000_000: raise ValueError("feed exceeds 2MB limit")
+                raw=f.read(MAX_FEED_BYTES+1)
+                if len(raw)>MAX_FEED_BYTES: raise ValueError("feed exceeds 16MiB limit")
                 parsed=list(parse(raw,f.geturl()))
             if not parsed: raise ValueError("no entries matched")
-            for title,url,date in parsed[:100]:
+            cutoff=dt.datetime.now(UTC)-dt.timedelta(days=LOOKBACK_DAYS)
+            recent=[(title,url,date) for title,url,date in parsed if date and cutoff<=dt.datetime.fromisoformat(date)<=dt.datetime.now(UTC)+dt.timedelta(hours=1)]
+            recent.sort(key=lambda x:x[2], reverse=True)
+            for title,url,date in recent[:MAX_NEW_PER_SOURCE]:
                 key=(url,"")
                 if key in items: continue
-                items[key]={"source":s["id"],"title":title,"original_title":title,"url":url,"published":date,"kind":"官方公告","summary":"公开 RSS 标题；请回到原文核实详情。","quote":"","translation":"","collected":now,"snapshot":False}
+                items[key]={"source":s["id"],"title":title,"original_title":title,"url":url,"published":date,"kind":s.get("record_kind","官方公告"),"summary":"公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。","evidence":"title_only","quote":"","translation":"","collected":now,"snapshot":False}
                 added+=1
-            results.append({"source":s["id"],"status":"成功","scanned":len(parsed),"added":added})
+            results.append({"source":s["id"],"status":"成功","scanned":len(parsed),"eligible":len(recent),"added":added})
         except Exception as e:
             results.append({"source":s["id"],"status":"失败","error":str(e)[:300],"added":added})
     obj={"items":list(items.values()),"sources":sources,"run":{"at":now,"results":results}}
