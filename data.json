@@ -106,6 +106,510 @@
       "quote": "",
       "summary": "官方功能更新允许商家通过 Shop feed 发布商品相关内容。此条不是卖家反馈。",
       "snapshot": true
+    },
+    {
+      "source": "shopify",
+      "title": "Get more evidence for chargebacks on Agentic orders",
+      "original_title": "Get more evidence for chargebacks on Agentic orders",
+      "url": "https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
+      "published": "2026-11-25T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify",
+      "title": "Choose which staff get chargeback notifications",
+      "original_title": "Choose which staff get chargeback notifications",
+      "url": "https://changelog.shopify.com/posts/choose-which-staff-get-chargeback-notifications",
+      "published": "2026-11-25T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify",
+      "title": "Fraud and unauthorized chargebacks now include payment verification proof",
+      "original_title": "Fraud and unauthorized chargebacks now include payment verification proof",
+      "url": "https://changelog.shopify.com/posts/fraud-and-unauthorized-chargebacks-now-include-payment-verification-proof",
+      "published": "2026-11-25T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify",
+      "title": "Get AI-written responses for every chargeback reason",
+      "original_title": "Get AI-written responses for every chargeback reason",
+      "url": "https://changelog.shopify.com/posts/get-ai-written-responses-for-every-chargeback-reason",
+      "published": "2026-11-25T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify",
+      "title": "Manage agentic checkout for ChatGPT",
+      "original_title": "Manage agentic checkout for ChatGPT",
+      "url": "https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt",
+      "published": "2026-11-23T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-dev",
+      "title": "Storefront API 2027-01: ask `storeAvailability` for physical storefronts with `physicalStorefront: true`",
+      "original_title": "Storefront API 2027-01: ask `storeAvailability` for physical storefronts with `physicalStorefront: true`",
+      "url": "https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
+      "published": "2026-11-27T17:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Cute Affordable Accessories for Filipino Women - Hair Claw Clips, Mini Shoulder Bags, and Jade Rollers for Students and Young Moms",
+      "original_title": "Cute Affordable Accessories for Filipino Women - Hair Claw Clips, Mini Shoulder Bags, and Jade Rollers for Students and Young Moms",
+      "url": "https://community.shopify.com/t/cute-affordable-accessories-for-filipino-women-hair-claw-clips-mini-shoulder-bags-and-jade-rollers-for-students-and-young-moms/724537",
+      "published": "2026-11-29T07:51:28+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Feedback & Suggestions for Improvement",
+      "original_title": "Feedback & Suggestions for Improvement",
+      "url": "https://community.shopify.com/t/feedback-suggestions-for-improvement/724523",
+      "published": "2026-11-29T06:06:48+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Customer Controlled Sales Channel mirror",
+      "original_title": "Customer Controlled Sales Channel mirror",
+      "url": "https://community.shopify.com/t/customer-controlled-sales-channel-mirror/724499",
+      "published": "2026-11-29T02:36:17+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Is there a way to programmatically/automatically import available items with Shopify Collective?",
+      "original_title": "Is there a way to programmatically/automatically import available items with Shopify Collective?",
+      "url": "https://community.shopify.com/t/is-there-a-way-to-programmatically-automatically-import-available-items-with-shopify-collective/724496",
+      "published": "2026-11-29T01:44:50+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Black Friday is done. The chargeback wave is next. Is your evidence ready?",
+      "original_title": "Black Friday is done. The chargeback wave is next. Is your evidence ready?",
+      "url": "https://community.shopify.com/t/black-friday-is-done-the-chargeback-wave-is-next-is-your-evidence-ready/724488",
+      "published": "2026-11-29T00:46:35+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Shop app - Customers unknowingly purchasing region-specific products",
+      "original_title": "Shop app - Customers unknowingly purchasing region-specific products",
+      "url": "https://community.shopify.com/t/shop-app-customers-unknowingly-purchasing-region-specific-products/724469",
+      "published": "2026-11-28T21:46:50+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Free directory for independent Shopify stores. Stores are already joining",
+      "original_title": "Free directory for independent Shopify stores. Stores are already joining",
+      "url": "https://community.shopify.com/t/free-directory-for-independent-shopify-stores-stores-are-already-joining/724451",
+      "published": "2026-11-28T20:02:39+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Before you pay a supplier: two things that move your real cost more than the unit price",
+      "original_title": "Before you pay a supplier: two things that move your real cost more than the unit price",
+      "url": "https://community.shopify.com/t/before-you-pay-a-supplier-two-things-that-move-your-real-cost-more-than-the-unit-price/724434",
+      "published": "2026-11-28T17:46:13+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Home page structure",
+      "original_title": "Home page structure",
+      "url": "https://community.shopify.com/t/home-page-structure/724431",
+      "published": "2026-11-28T17:03:45+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Suspended Shopify Payments What Should I Do?",
+      "original_title": "Suspended Shopify Payments What Should I Do?",
+      "url": "https://community.shopify.com/t/suspended-shopify-payments-what-should-i-do/724398",
+      "published": "2026-11-28T12:26:01+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Comment améliorer ma boutique Shopify et attirer mes premiers clients ? »",
+      "original_title": "Comment améliorer ma boutique Shopify et attirer mes premiers clients ? »",
+      "url": "https://community.shopify.com/t/comment-ameliorer-ma-boutique-shopify-et-attirer-mes-premiers-clients/724395",
+      "published": "2026-11-28T11:58:13+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "How do you stop subscription renewals automatically when a customer refunds or cancels an order?",
+      "original_title": "How do you stop subscription renewals automatically when a customer refunds or cancels an order?",
+      "url": "https://community.shopify.com/t/how-do-you-stop-subscription-renewals-automatically-when-a-customer-refunds-or-cancels-an-order/724391",
+      "published": "2026-11-28T11:29:20+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Before Cyber Monday: a short check of your Black Friday orders",
+      "original_title": "Before Cyber Monday: a short check of your Black Friday orders",
+      "url": "https://community.shopify.com/t/before-cyber-monday-a-short-check-of-your-black-friday-orders/724254",
+      "published": "2026-11-28T05:15:58+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Can you update product info from Shopify Collective to external sources through an API?",
+      "original_title": "Can you update product info from Shopify Collective to external sources through an API?",
+      "url": "https://community.shopify.com/t/can-you-update-product-info-from-shopify-collective-to-external-sources-through-an-api/724223",
+      "published": "2026-11-28T00:33:57+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Title: Can we charge a customer's saved Shopify payment method for additional off-session payments?",
+      "original_title": "Title: Can we charge a customer's saved Shopify payment method for additional off-session payments?",
+      "url": "https://community.shopify.com/t/title-can-we-charge-a-customers-saved-shopify-payment-method-for-additional-off-session-payments/724207",
+      "published": "2026-11-27T22:05:51+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "How are you cleaning fake sign-ups off your customer list after BFCM?",
+      "original_title": "How are you cleaning fake sign-ups off your customer list after BFCM?",
+      "url": "https://community.shopify.com/t/how-are-you-cleaning-fake-sign-ups-off-your-customer-list-after-bfcm/724206",
+      "published": "2026-11-27T22:05:29+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Is it possible to use Shopify Collective outside of Shopify? Like programmatically could I handle tracking inventory, order processing, and shipments outside of Shopify?",
+      "original_title": "Is it possible to use Shopify Collective outside of Shopify? Like programmatically could I handle tracking inventory, order processing, and shipments outside of Shopify?",
+      "url": "https://community.shopify.com/t/is-it-possible-to-use-shopify-collective-outside-of-shopify-like-programmatically-could-i-handle-tracking-inventory-order-processing-and-shipments-outside-of-shopify/724205",
+      "published": "2026-11-27T21:51:31+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Are Doba and Dawg good dropshipping suppliers for pet products in the USA?",
+      "original_title": "Are Doba and Dawg good dropshipping suppliers for pet products in the USA?",
+      "url": "https://community.shopify.com/t/are-doba-and-dawg-good-dropshipping-suppliers-for-pet-products-in-the-usa/724168",
+      "published": "2026-11-27T18:18:35+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Dark Hours Scam",
+      "original_title": "Dark Hours Scam",
+      "url": "https://community.shopify.com/t/dark-hours-scam/724167",
+      "published": "2026-11-27T18:15:06+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Selling gift boxes with local pickup? The box's stock count adds up every location",
+      "original_title": "Selling gift boxes with local pickup? The box's stock count adds up every location",
+      "url": "https://community.shopify.com/t/selling-gift-boxes-with-local-pickup-the-boxs-stock-count-adds-up-every-location/724156",
+      "published": "2026-11-27T17:33:53+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Swipe gallery or stacked images on mobile product pages?",
+      "original_title": "Swipe gallery or stacked images on mobile product pages?",
+      "url": "https://community.shopify.com/t/swipe-gallery-or-stacked-images-on-mobile-product-pages/724108",
+      "published": "2026-11-27T13:54:41+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Test sale codes on your wholesale prices",
+      "original_title": "Test sale codes on your wholesale prices",
+      "url": "https://community.shopify.com/t/test-sale-codes-on-your-wholesale-prices/724092",
+      "published": "2026-11-27T12:53:57+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "How I clean up messy 1688/supplier spreadsheets before importing into Shopify",
+      "original_title": "How I clean up messy 1688/supplier spreadsheets before importing into Shopify",
+      "url": "https://community.shopify.com/t/how-i-clean-up-messy-1688-supplier-spreadsheets-before-importing-into-shopify/724080",
+      "published": "2026-11-27T11:50:12+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Hi every one",
+      "original_title": "Hi every one",
+      "url": "https://community.shopify.com/t/hi-every-one/723631",
+      "published": "2026-11-27T11:11:10+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Seeing more posts that seem to be here for the link, not the discussion",
+      "original_title": "Seeing more posts that seem to be here for the link, not the discussion",
+      "url": "https://community.shopify.com/t/seeing-more-posts-that-seem-to-be-here-for-the-link-not-the-discussion/723626",
+      "published": "2026-11-27T10:47:07+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Shopify Markets: Consistent EU VAT-inclusive pricing and B2B VAT deduction – API decimal precision limitation",
+      "original_title": "Shopify Markets: Consistent EU VAT-inclusive pricing and B2B VAT deduction – API decimal precision limitation",
+      "url": "https://community.shopify.com/t/shopify-markets-consistent-eu-vat-inclusive-pricing-and-b2b-vat-deduction-api-decimal-precision-limitation/723614",
+      "published": "2026-11-27T10:03:26+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Looking for feedback: Built a dedicated Shopify ↔ eMAG Marketplace (RO/HU/BG) sync app (Free Public Beta)",
+      "original_title": "Looking for feedback: Built a dedicated Shopify ↔ eMAG Marketplace (RO/HU/BG) sync app (Free Public Beta)",
+      "url": "https://community.shopify.com/t/looking-for-feedback-built-a-dedicated-shopify-emag-marketplace-ro-hu-bg-sync-app-free-public-beta/723613",
+      "published": "2026-11-27T09:54:20+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "AI Customer Support vs. AI Sales Assistance: Are We Measuring the Wrong Things?",
+      "original_title": "AI Customer Support vs. AI Sales Assistance: Are We Measuring the Wrong Things?",
+      "url": "https://community.shopify.com/t/ai-customer-support-vs-ai-sales-assistance-are-we-measuring-the-wrong-things/723611",
+      "published": "2026-11-27T09:45:04+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "5 Customer Questions That Can Make or Break a Black Friday Sale",
+      "original_title": "5 Customer Questions That Can Make or Break a Black Friday Sale",
+      "url": "https://community.shopify.com/t/5-customer-questions-that-can-make-or-break-a-black-friday-sale/723603",
+      "published": "2026-11-27T09:09:29+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Beyond Chatbots: Could MCP Change How Shopify Merchants Manage Their Stores?",
+      "original_title": "Beyond Chatbots: Could MCP Change How Shopify Merchants Manage Their Stores?",
+      "url": "https://community.shopify.com/t/beyond-chatbots-could-mcp-change-how-shopify-merchants-manage-their-stores/723602",
+      "published": "2026-11-27T09:06:12+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-11-29T08:22:18.786578+00:00",
+      "snapshot": false
     }
   ],
   "sources": [
@@ -116,7 +620,7 @@
       "priority": "P0",
       "kind": "manual",
       "url": "https://sellercentral.amazon.com/seller-forums/discussions",
-      "note": "官方论坛，帖子仍属卖家自述。使用授权采集或导入；默认不直接抓取。"
+      "note": "保留官方/社区入口；站点条款限制自动抓取，需取得许可后通过审核导入。"
     },
     {
       "id": "temu-cn",
@@ -125,7 +629,7 @@
       "priority": "P0",
       "kind": "manual",
       "url": "https://www.wearesellers.com/explore/category-79",
-      "note": "中国卖家；站点限制转载，默认仅导入链接、授权摘录及自主摘要。"
+      "note": "保留官方/社区入口；站点条款限制自动抓取，需取得许可后通过审核导入。"
     },
     {
       "id": "temu-uk",
@@ -134,7 +638,7 @@
       "priority": "P0",
       "kind": "manual",
       "url": "https://www.reddit.com/r/temuselleruk/",
-      "note": "英国本土卖家；通过获授权 Reddit API 或人工导入。"
+      "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
     },
     {
       "id": "ecommerce",
@@ -143,7 +647,7 @@
       "priority": "P1",
       "kind": "manual",
       "url": "https://www.reddit.com/r/ecommerce/",
-      "note": "跨平台经营经验；按实际卖家身份筛选，过滤引流。"
+      "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
     },
     {
       "id": "facebookads",
@@ -152,16 +656,18 @@
       "priority": "P1",
       "kind": "manual",
       "url": "https://www.reddit.com/r/FacebookAds/",
-      "note": "独立站广告投放；补充信源，需授权访问。"
+      "note": "Reddit Data API 需要批准及 OAuth；当前无授权，保留链接和经许可的导入入口，不直接抓取。"
     },
     {
       "id": "shopify",
       "name": "Shopify Changelog",
       "platform": "Shopify",
       "priority": "P1",
-      "kind": "manual",
+      "kind": "rss",
       "url": "https://changelog.shopify.com/",
-      "note": "官方功能动态，导入后标记为官方公告。"
+      "note": "公开官方更新订阅，实际连接待运行验证；仅收标题、日期和链接。",
+      "enabled": true,
+      "feed": "https://changelog.shopify.com/feed"
     },
     {
       "id": "shopify-dev",
@@ -172,7 +678,7 @@
       "enabled": true,
       "url": "https://shopify.dev/changelog",
       "feed": "https://shopify.dev/changelog/feed.xml",
-      "note": "公开订阅；开发者动态，非卖家原声。实时连通性需本地验证。"
+      "note": "公开开发者订阅；采用有界流量限制，仅收近期标题、日期和链接。"
     },
     {
       "id": "shopify-community",
@@ -180,10 +686,11 @@
       "platform": "Shopify",
       "priority": "P1",
       "kind": "rss",
-      "enabled": false,
+      "enabled": true,
       "url": "https://community.shopify.com/",
       "feed": "https://community.shopify.com/latest.rss",
-      "note": "候选 RSS，启用前核对订阅地址及使用条款。"
+      "note": "社区公开订阅候选；仅收标题和链接，不把社区帖子标记为官方公告或已核实原声。运行后检查可用性。",
+      "record_kind": "待核验线索"
     },
     {
       "id": "ebay",
@@ -214,62 +721,67 @@
     }
   ],
   "run": {
-    "at": "2026-11-29T08:18:14.237921+00:00",
+    "at": "2026-11-29T08:22:18.786578+00:00",
     "results": [
       {
         "source": "amazon",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "temu-cn",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "temu-uk",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "ecommerce",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "facebookads",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "shopify",
-        "status": "待导入",
-        "added": 0
+        "status": "成功",
+        "scanned": 1672,
+        "eligible": 5,
+        "added": 5
       },
       {
         "source": "shopify-dev",
-        "status": "失败",
-        "error": "feed exceeds 2MB limit",
-        "added": 0
+        "status": "成功",
+        "scanned": 824,
+        "eligible": 1,
+        "added": 1
       },
       {
         "source": "shopify-community",
-        "status": "未启用",
-        "added": 0
+        "status": "成功",
+        "scanned": 30,
+        "eligible": 30,
+        "added": 30
       },
       {
         "source": "ebay",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "tiktok",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       },
       {
         "source": "walmart",
-        "status": "待导入",
+        "status": "待授权/审核导入",
         "added": 0
       }
     ]
