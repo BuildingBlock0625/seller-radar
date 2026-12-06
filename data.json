@@ -2640,6 +2640,118 @@
       "translation": "",
       "collected": "2026-12-05T07:44:57.732785+00:00",
       "snapshot": false
+    },
+    {
+      "source": "shopify-dev",
+      "title": "Transfer custom apps to merchant organizations",
+      "original_title": "Transfer custom apps to merchant organizations",
+      "url": "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
+      "published": "2026-12-05T20:00:00+00:00",
+      "kind": "官方公告",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Technical Guide: Configuring Shopify Basic, Advanced & Plus Checkouts + Klaviyo Flows for UK DMCC (1 Jan 2027)",
+      "original_title": "Technical Guide: Configuring Shopify Basic, Advanced & Plus Checkouts + Klaviyo Flows for UK DMCC (1 Jan 2027)",
+      "url": "https://community.shopify.com/t/technical-guide-configuring-shopify-basic-advanced-plus-checkouts-klaviyo-flows-for-uk-dmcc-1-jan-2027/729265",
+      "published": "2026-12-06T02:07:36+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Renting items out? Shopify's stock count can't tell one date from another",
+      "original_title": "Renting items out? Shopify's stock count can't tell one date from another",
+      "url": "https://community.shopify.com/t/renting-items-out-shopifys-stock-count-cant-tell-one-date-from-another/729264",
+      "published": "2026-12-06T01:40:51+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Former Employee Macbook Access",
+      "original_title": "Former Employee Macbook Access",
+      "url": "https://community.shopify.com/t/former-employee-macbook-access/729217",
+      "published": "2026-12-05T17:13:01+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Merchants need a way to prevent website discounts from overlapping with Shop Campaigns costs",
+      "original_title": "Merchants need a way to prevent website discounts from overlapping with Shop Campaigns costs",
+      "url": "https://community.shopify.com/t/merchants-need-a-way-to-prevent-website-discounts-from-overlapping-with-shop-campaigns-costs/729211",
+      "published": "2026-12-05T16:08:21+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "Community active",
+      "original_title": "Community active",
+      "url": "https://community.shopify.com/t/community-active/729097",
+      "published": "2026-12-05T12:11:52+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "How do you vet a new product before spending money on ads?",
+      "original_title": "How do you vet a new product before spending money on ads?",
+      "url": "https://community.shopify.com/t/how-do-you-vet-a-new-product-before-spending-money-on-ads/729083",
+      "published": "2026-12-05T10:07:29+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
+    },
+    {
+      "source": "shopify-community",
+      "title": "What Is the Biggest Challenge You Face During Shopify Inventory Counts?",
+      "original_title": "What Is the Biggest Challenge You Face During Shopify Inventory Counts?",
+      "url": "https://community.shopify.com/t/what-is-the-biggest-challenge-you-face-during-shopify-inventory-counts/729080",
+      "published": "2026-12-05T09:53:11+00:00",
+      "kind": "待核验线索",
+      "summary": "公开 RSS 标题级记录，非正文级卖家原声；请回到原文核实。",
+      "evidence": "title_only",
+      "quote": "",
+      "translation": "",
+      "collected": "2026-12-06T07:30:03.174373+00:00",
+      "snapshot": false
     }
   ],
   "sources": [
@@ -2751,7 +2863,7 @@
     }
   ],
   "run": {
-    "at": "2026-12-05T07:44:57.732785+00:00",
+    "at": "2026-12-06T07:30:03.174373+00:00",
     "results": [
       {
         "source": "amazon",
@@ -2783,21 +2895,21 @@
         "status": "成功",
         "scanned": 250,
         "eligible": 5,
-        "added": 3
+        "added": 0
       },
       {
         "source": "shopify-dev",
         "status": "成功",
-        "scanned": 835,
+        "scanned": 833,
         "eligible": 13,
-        "added": 4
+        "added": 1
       },
       {
         "source": "shopify-community",
         "status": "成功",
         "scanned": 30,
         "eligible": 30,
-        "added": 20
+        "added": 7
       },
       {
         "source": "ebay",
